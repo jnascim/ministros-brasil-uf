@@ -1,0 +1,14 @@
+Tema,Descrição
+Cobertura,"851 registros de 15/03/1985 a 31/12/2026, dos quais 756 entram nos totais. São 559 pessoas distintas, 50 delas mulheres."
+Unidade de contagem,"Na Síntese, cada pessoa conta uma vez por governo, mesmo que tenha ocupado várias pastas. Quem atravessou dois mandatos conta em ambos."
+Fora dos totais,"Interinos, posses suspensas ou não efetivadas e cargos sem status ministerial confirmado. Continuam na aba Nomeações, com o motivo."
+Critério da UF,"1) UF do mandato em curso, recém-eleito ou encerrado até 62 dias da posse; 2) UF do último mandato eletivo anterior; 3) para filiados sem mandato localizado, UF indicada na lista de gabinete; 4) UF de nascimento. A coluna de nascimento permite recalcular só pela origem."
+Partido,"Partido na posse, com a sigla da época. Quando lista e biografia divergem, a observação da linha registra a escolha. Sem partido inclui militares e técnicos; não equivale ao critério do Ipea, que classifica pela representação do partido no governo."
+Gênero,"Conforme o registro público no Wikidata; nos casos sem registro, pelo nome."
+Fontes,"Base nominal: listas de gabinete da Wikipédia. Biografias: Wikipédia e Wikidata. Conferência parcial: Biblioteca da Presidência da República, Ipea e imprensa. A base não foi conferida linha a linha no Diário Oficial."
+Por que não o Ipea,O Ipea publica para download apenas séries agregadas por gabinete e partido; não foi encontrada a lista nominal.
+Correções,"116 linhas trazem observação, entre correções de data, interinidade, partido e UF e linhas acrescentadas."
+Omissões da fonte,"Foram acrescentados casos ausentes das listas (Indústria e Comércio em 1992–1994, Defesa em 1999–2002, Assistência Social e Segurança Alimentar em 2003, entre outros). Pode haver outras omissões."
+Lacunas,"Nos 713 pares pessoa-governo, 15 estão sem UF e 26 sem partido, concentrados em Sarney (21 sem partido)."
+Collor,"As secretarias da Presidência entram como na lista de gabinete, o que eleva o total em relação a outras contagens."
+Lula 4,"Os 41 nomes anunciados em 30/12/2026, com posse marcada para 05/01/2027, estão em aba própria e na última linha da Síntese. Por não terem tomado posse, não entram nas abas Nomeações, Pessoas, UF por governo e Partido por governo, nem no total de pessoas distintas. A linha retrata o gabinete inicial, enquanto as demais somam todos os titulares de cada governo. Fontes: InfoMoney, Terra, Brasil 247, O Liberal, Metrópoles e perfis na imprensa."
