@@ -6,6 +6,12 @@ Base dos ministros de Estado do Brasil por gênero, UF e partido, de Sarney aos 
 
 Vídeo: [`video/ministros-por-uf-1985-2027.mp4`](video/ministros-por-uf-1985-2027.mp4) (1080×1350, 60 fps, 69 s, sem áudio).
 
+## Cartograma
+
+![Estados no tamanho de sua presença nos ministérios](imagens/cartograma_uf.png)
+
+Cada quadrado é um ministro titular em um governo, de Sarney a Lula 3, mais os nomes anunciados para Lula 4: 728 com UF identificada. Cada pessoa conta uma vez por governo. A cor indica ministros por milhão de habitantes (Censo 2022). As áreas são exatas; os contornos são deformados para caber nelas, e alguns Estados vizinhos deixam de se tocar.
+
 ## Dados (`dados/`)
 
 | Arquivo | Conteúdo |
@@ -47,6 +53,24 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 Para um quadro avulso (instante em segundos): `python gerar_video.py quadro 40 quadro.png`.
 
+Para o cartograma (requer também o Google Chrome; o `grade.py` só é necessário se os dados mudarem):
+
+```bash
+.venv/bin/pip install -r cartograma/requirements.txt
+```
+
+```bash
+.venv/bin/python cartograma/grade.py ministros
+```
+
+```bash
+.venv/bin/python cartograma/gerar_cartograma.py
+```
+
+Se as contagens mudarem, revise também os textos e as comparações escritos em `gerar_cartograma.py`.
+
 ## Créditos
 
 Textos e dados derivados da Wikipédia (CC BY-SA 4.0) e do Wikidata (CC0). As fotos têm licenças próprias, listadas em [`fotos/CREDITOS.md`](fotos/CREDITOS.md).
+
+O cartograma segue o modelo visual de “Brazil’s Economy”, de Josep Ferrer (databites.tech). Malha das UFs e população: IBGE.
