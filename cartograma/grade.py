@@ -9,7 +9,7 @@ from shapely.ops import unary_union,transform
 from scipy.fft import dctn,idctn
 from scipy.ndimage import gaussian_filter,map_coordinates
 from contagem import IB,ENT,n
-mode,seed=sys.argv[1],int(sys.argv[2]) if len(sys.argv)>2 else 21; assert mode in('ministros','territorio'); random.seed(seed)
+mode=sys.argv[1]; seed=int(sys.argv[2]) if len(sys.argv)>2 else {'ministros':35,'territorio':21}.get(mode); assert mode in('ministros','territorio'); random.seed(seed)
 g=gpd.read_file(os.path.join(ENT,'malha_uf_ibge.json')).set_crs(4326,allow_override=True).to_crs('+proj=laea +lat_0=-15 +lon_0=-54')
 g['uf']=g.codarea.astype(int).map(IB)
 def big(x): return max(x.geoms,key=lambda p:p.area) if x.geom_type=='MultiPolygon' else x
