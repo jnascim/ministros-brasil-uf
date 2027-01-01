@@ -29,7 +29,7 @@ Cada quadrado é um ministro titular em um governo, de Sarney a Lula 3, mais os 
 - **Vídeo:** titulares em exercício, em retratos a cada seis meses, aproximadamente, com interpolação entre eles. O primeiro retrato é de 45 dias após o início do governo e o último, de 30 dias antes do fim. Os percentuais diferem da `sintese.csv`, que soma todos os titulares de cada governo.
 - **UF:** a do mandato eletivo ou, sem mandato, a de nascimento; o critério completo está em `metodo.csv`. Os percentuais por UF excluem ministros sem UF identificada ou nascidos no exterior.
 - **Mulheres:** percentual sobre todos os titulares em exercício.
-- **Lula 4:** nomes anunciados, com posse marcada para 05/01/2027. São 41, todos com UF identificada. O vídeo e o quadro final foram gerados antes de três deles (Justiça, Portos e Aeroportos e Relações Exteriores) terem a UF localizada, em São Paulo: neles, SP aparece com 29% e o Nordeste com 42%; na base atual são 34% e 39%.
+- **Lula 4:** nomes anunciados, com posse marcada para 05/01/2027. São 41, todos com UF identificada.
 
 ## Limitações
 
