@@ -10,7 +10,7 @@ Vídeo: [`video/ministros-por-uf-1985-2027.mp4`](video/ministros-por-uf-1985-202
 
 ![Estados no tamanho de sua presença nos ministérios](imagens/cartograma_uf.png)
 
-Cada quadrado é um ministro titular em um governo, de Sarney a Lula 3, mais os nomes anunciados para Lula 4: 728 com UF identificada. Cada pessoa conta uma vez por governo. A cor indica ministros por milhão de habitantes (Censo 2022). As áreas são exatas; os contornos são deformados para caber nelas, e alguns Estados vizinhos deixam de se tocar.
+Cada quadrado é um ministro titular em um governo, de Sarney a Lula 3, mais os nomes anunciados para Lula 4: 731 com UF identificada. Cada pessoa conta uma vez por governo. A cor indica ministros por milhão de habitantes (Censo 2022). As áreas são exatas; os contornos são deformados para caber nelas, e alguns Estados vizinhos deixam de se tocar.
 
 ## Dados (`dados/`)
 
@@ -29,7 +29,7 @@ Cada quadrado é um ministro titular em um governo, de Sarney a Lula 3, mais os 
 - **Vídeo:** titulares em exercício, em retratos a cada seis meses, aproximadamente, com interpolação entre eles. O primeiro retrato é de 45 dias após o início do governo e o último, de 30 dias antes do fim. Os percentuais diferem da `sintese.csv`, que soma todos os titulares de cada governo.
 - **UF:** a do mandato eletivo ou, sem mandato, a de nascimento; o critério completo está em `metodo.csv`. Os percentuais por UF excluem ministros sem UF identificada ou nascidos no exterior.
 - **Mulheres:** percentual sobre todos os titulares em exercício.
-- **Lula 4:** nomes anunciados, com posse marcada para 05/01/2027. São 41, dos quais 38 com UF identificada.
+- **Lula 4:** nomes anunciados, com posse marcada para 05/01/2027. São 41, todos com UF identificada. O vídeo e o quadro final foram gerados antes de três deles (Justiça, Portos e Aeroportos e Relações Exteriores) terem a UF localizada, em São Paulo: neles, SP aparece com 29% e o Nordeste com 42%; na base atual são 34% e 39%.
 
 ## Limitações
 

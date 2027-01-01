@@ -11,7 +11,7 @@ c=collections.Counter(v for r in g for v in r if v); assert dict(c)==n,{u:(c[u],
 bad=[u for u in n if label(np.array(g)==u)[1]!=1]; assert not bad,(bad,[(i,"".join(v or ". " for v in g[i])) for i in range(6,11)])
 L=[r for r in csv.reader(open(os.path.join(ENT,'grade_territorio.csv')))]
 S=lambda k:sum(n[u] for u in REG[k].split())
-assert T==728 and n['SP']==165 and S('NE')==171 and n['RJ']==S('N')+S('CO')+n['PR'] and n['MG']>S('N')+S('CO') and S('N')==32 and n['RS']==62 and n['RO']==n['AP']==1 and n['AM']==8 and n['BA']>S('CO')
+assert T==731 and n['SP']==168 and S('NE')==171 and n['RJ']==S('N')+S('CO')+n['PR'] and n['MG']>S('N')+S('CO') and S('N')==32 and n['RS']==62 and n['RO']==n['AP']==1 and n['AM']==8 and n['BA']>S('CO')
 m=T/P*1e6; R={u:n[u]/pop[u]*1e6 for u in n}
 A=[(0.6,'B47F00'),(1.5,'DDA200'),(2.4,'FFD04A'),(m,'FFEBAF'),(4.2,'A9D9BB'),(5.0,'4DB377'),(6.6,'0F8A45')]
 def col(v):
@@ -51,9 +51,9 @@ def box(u,w,h):  # melhor posicao para caixa w x h celulas dentro da UF
                 if best is None or d<best[0]:best=(d,x+w/2,y+h/2)
     return best and (X0+best[1]*C,Y0+best[2]*C)
 BIG={'SP':('São Paulo',20,38,['Quase o Nordeste','inteiro (171)'],9,6),'RJ':('Rio de Janeiro',15,26,['Igual a Norte, Centro-','Oeste e Paraná somados'],8,5),
- 'MG':('Minas Gerais',14,24,['Mais que Norte e','Centro-Oeste juntos'],7,5),'RS':('Rio Grande do Sul',11,21,['Quase o dobro','do Norte (32)'],7,4)}
+ 'MG':('Minas Gerais',14,24,['Mais que Norte e','Centro-Oeste juntos'],8,4),'RS':('Rio Grande do Sul',11,21,['Quase o dobro','do Norte (32)'],7,4)}
 for u,(nm,a,b_,sub,w,h) in BIG.items():
-    x,y=next(q for q in (box(u,w-i,h-j) for j in range(3) for i in range(3)) if q); H=a+b_+len(sub)*9.5; y-=H/2; f='#fff' if R[u]>5 else INK; x+=3.05*C*(u=='RS'); y+=2.9*C*(u=='RS'); hc=col(R[u])
+    x,y=next(q for q in (box(u,w-i,h-j) for i in range(4) for j in range(2)) if q); H=a+b_+len(sub)*9.5; y-=H/2; f='#fff' if R[u]>5 else INK; hc=col(R[u])
     tx(x,y+a*.8,nm,a,'p',fill=f,halo=hc); tx(x,y+a+b_*.78,n[u],b_,'p',fill=f,halo=hc)
     for i,s in enumerate(sub): tx(x,y+a+b_+7+i*9.5,s,7.8,w=600,fill=f,halo=hc)
 call={'RR','AP','RO','MS'}
@@ -81,7 +81,7 @@ for i,t_ in enumerate(['O Norte (contornado) tem','45% do território, mas só',
 # cabecalho
 tx(16,72,'Ministros do Brasil',79,'p','start',w=700); o[-1]=o[-1].replace('<text','<text id="tt"')
 tx(784,106,'Estados no tamanho de sua presença nos ministérios, não do território',20.5,'p','end',w=700); o[-1]=o[-1].replace('<text','<text id="st"')
-for i,t_ in enumerate(['O mapa traz os ministros que passaram','pela Esplanada desde a redemocratização','(1985), incluindo os indicados por Lula','para seu quarto mandato (2027–2030).','','Cada quadrado é um ministro titular em','um governo: são 728. O Amazonas, maior','Estado em território, ocupa só 8.']): tx(18,140+i*12.6-(5 if i>4 else 0),t_,9.4,an='start')
+for i,t_ in enumerate(['O mapa traz os ministros que passaram','pela Esplanada desde a redemocratização','(1985), incluindo os indicados por Lula','para seu quarto mandato (2027–2030).','','Cada quadrado é um ministro titular em','um governo: são 731. O Amazonas, maior','Estado em território, ocupa só 8.']): tx(18,140+i*12.6-(5 if i>4 else 0),t_,9.4,an='start')
 tx(18,262,'Cor: ministros por milhão de habitantes',8.2,an='start',w=700)
 o.append('<defs><linearGradient id="lg">'+''.join(f'<stop offset="{(a-.6)/6.0}" stop-color="#{x}"/>' for a,x in A)+'</linearGradient></defs>')
 o.append(f'<rect x="36" y="268" width="140" height="8" fill="url(#lg)"/>'); mx=36+140*(m-.6)/6.0
@@ -89,7 +89,7 @@ o.append(f'<path d="M{mx:.1f} 265v14" stroke="{INK}" stroke-width="1"/>')
 tx(33,275.5,'0,6',8.5,'p','end');tx(179,275.5,'6,6',8.5,'p','start');tx(mx,288,'Média do Brasil: 3,6',7.5,fill='#4a5a50')
 # rodape
 GR='#0F8A45';y=762
-tx(18,y+12,'49%',36,'p','start',GR)
+tx(18,y+12,'50%',36,'p','start',GR)
 for i,t_ in enumerate(['dos ministros vêm de três','Estados: São Paulo, Rio de','Janeiro e Minas Gerais']): tx(106,y-8+i*12,t_,9,an='start')
 tx(262,y+12,'1',36,'p','start',GR)
 for i,t_ in enumerate(['único ministro desde 1985:','é o que têm, cada um,','Amapá e Rondônia']): tx(290,y-8+i*12,t_,9,an='start')
@@ -98,7 +98,7 @@ for i,t_ in enumerate(['Rio de Janeiro: 6,6 ministros por milhão de habitantes,
 o.append(f'<path d="M248 {y-20}v40M438 {y-20}v40" stroke="{INK}" stroke-width=".8"/><path d="M16 798H784" stroke="{INK}" stroke-width=".8"/>')
 for i,t_ in enumerate(['Fonte: base De onde vêm os ministros (listas de gabinete e biografias da Wikipédia e do Wikidata); população do Censo 2022 (IBGE); malha do IBGE.',
  'Cada pessoa conta uma vez por governo; quem serviu em dois governos conta em ambos. UF do mandato eletivo ou, sem mandato, de filiação ou nascimento.',
- 'Lula 4: nomes anunciados em 30/12/2026, com posse marcada para 05/01/2027. Fora do mapa: 18 registros sem UF localizada, 8 nascidos no exterior e',
+ 'Lula 4: nomes anunciados em 30/12/2026, com posse marcada para 05/01/2027. Fora do mapa: 15 registros sem UF localizada, 8 nascidos no exterior e',
  'interinos. No mapa por território, o DF foi arredondado para 1 quadrado. Modelo visual: “Brazil’s Economy”, de Josep Ferrer (databites.tech).']): tx(16,811+i*10,t_,7,an='start',fill='#4a5a50')
 tx(784,811,'Dados abertos',7.5,an='end',w=700);tx(784,821,'github.com/jnascim/',7.5,an='end',w=700);tx(784,831,'ministros-brasil-uf',7.5,an='end',w=700)
 svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 852" width="800" height="852" fill="none">'+''.join(o)+'</svg>'
