@@ -57,7 +57,7 @@ INFO=[('José Sarney','1985–1990','sarney','*Minas* sai na frente; o %Nordeste
 ('Michel Temer','2016–2018','temer','*São Paulo* encolhe; %Pernambuco% chega a 17%.'),
 ('Jair Bolsonaro','2019–2022','bolsonaro','Nenhum ministro do %Nordeste% no primeiro ano.'),
 ('Luiz Inácio Lula da Silva','3º mandato · 2023–2026','lula3','%Pernambuco% vira a segunda força.'),
-('Luiz Inácio Lula da Silva','4º mandato · 41 nomes anunciados','lula3','%Nordeste% larga com 42%; *São Paulo*, com 29%.')]
+('Luiz Inácio Lula da Silva','4º mandato · 41 nomes anunciados','lula3','%Nordeste% larga com 39%; *São Paulo*, com 34%.')]
 PC={'*':(37,99,220),'%':(204,44,32),'#':(178,118,8)}
 RK='/System/Library/Fonts/Supplemental/Rockwell.ttc'
 _n={ImageFont.truetype(RK,20,index=i).getname()[1]:i for i in range(4)}
@@ -119,7 +119,7 @@ def rich(d,x,y,txt,f,maxw,lh,a):
 # ---- roteiro (segundos)
 TE=2.8;CO=.5;RUN=50.0;LT=2.2;HOLD=3.5;ZO=1.4;END_=9.0
 S1=TE+CO;S2=S1+RUN;S3=S2+LT;S4=S3+HOLD;S5=S4+ZO;TOT=S5+END_;WIN=10.
-CC=['%Nordeste%: 42%, a maior fatia já vista em início de governo.','*São Paulo* segue em primeiro, com 29%.']
+CC=['%Nordeste%: 39%, a maior fatia já vista em início de governo.','*São Paulo* segue em primeiro, com 34%.']
 def frontier(s):
     if s<S2: return T0+(L4-T0)*(s-S1)/RUN
     return L4+(T1-L4)*ease((s-S2)/LT)
@@ -195,7 +195,7 @@ def frame(s):
             d.text((cx,yb+34),p,font=font(ps,800),fill=c,anchor='ms')
             for i,q in enumerate(nl): d.text((cx,yb+57+i*(ns+1)),q,font=font(ns,700),fill=c,anchor='ms')
         for j,(k,n,c) in enumerate(B):
-            w=e[j+1]-e[j];a=la*min(1,max(0,(w-19)/3))*(1-pale[j]*.8)
+            w=e[j+1]-e[j];a=la*min(1,max(0,(w-17.5)/3))*(1-pale[j]*.8)
             if j>=6: a*=1-m
             lab((e[j]+e[j+1])/2,w,n,v[j],LC.get(k,c),a)
         if m: 
