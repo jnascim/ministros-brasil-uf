@@ -12,6 +12,12 @@ Vídeo: [`video/ministros-por-uf-1985-2027.mp4`](video/ministros-por-uf-1985-202
 
 Cada quadrado é um ministro titular em um governo, de Sarney a Lula 3, mais os nomes anunciados para Lula 4: 731 com UF identificada. Cada pessoa conta uma vez por governo. A cor indica ministros por milhão de habitantes (Censo 2022). As áreas são exatas; os contornos são deformados para caber nelas, e alguns Estados vizinhos deixam de se tocar.
 
+### Só Lula 4
+
+![Os ministros de Lula 4 por Estado](imagens/cartograma_lula4.png)
+
+Cada quadrado é um dos 41 nomes anunciados, com a pasta. O símbolo roxo marca as 10 pastas ocupadas por mulheres. A cor usa escala logarítmica, e a posição dos Estados é aproximada.
+
 ## Dados (`dados/`)
 
 | Arquivo | Conteúdo |
@@ -67,7 +73,11 @@ Para o cartograma (requer também o Google Chrome; o `grade.py` só é necessár
 .venv/bin/python cartograma/gerar_cartograma.py
 ```
 
-Se as contagens mudarem, revise também os textos e as comparações escritos em `gerar_cartograma.py`.
+```bash
+.venv/bin/python cartograma/gerar_cartograma_lula4.py
+```
+
+Se as contagens mudarem, revise também os textos e as comparações escritos nos dois scripts e, no de Lula 4, a grade desenhada à mão (`GRADE`).
 
 ## Créditos
 
